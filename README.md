@@ -25,7 +25,7 @@ Me chamo **Gabriel Jeremias Cherem**, tenho 19 anos e sou natural de Florianópo
 - 🔭 Atualmente focado em desenvolvimento de software
 - 🌱 Sempre aprendendo novas tecnologias
 - 📍 Florianópolis, Santa Catarina, Brasil
-- 🎓 19 anos
+- 🎓 20 anos
 
 ---
 
