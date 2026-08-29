@@ -2,7 +2,7 @@
 
 ## Desenvolvedor Aprendiz
 
-Me chamo **Gabriel Jeremias Cherem**, tenho 20 anos e sou natural de Florianópolis/SC. Concluí o ensino médio no IFSC, com o curso técnico em Telecomunicações. Atualmente, estou cursando Ciência da Computação na Univali. Sou apaixonado por Desenvolvimento de Software e onde Compartilho meu Perfil pessoal do Linkedin e meus projetos.
+Me chamo **Gabriel Jeremias Cherem**, tenho 20 anos e sou natural de Florianópolis/SC. Concluí o ensino médio no IFSC, com o curso técnico em Telecomunicações. Atualmente, estou cursando Ciência da Computação na Univali e Engenharia de Software. Sou apaixonado por Desenvolvimento de Software e onde Compartilho meu Perfil pessoal do Linkedin e meus projetos.
 
 ---
 
