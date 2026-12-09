@@ -205,7 +205,7 @@ Me chamo **Gabriel Jeremias Cherem**, tenho 21 anos e sou natural de Florianópo
 
 <div align="center">
 
-<a  href="https:wwwlinkedincomingabriel-jeremias-cherem-66528727a">
+<a  href="https://www.linkedin.com/in/gabriel-jeremias-cherem-66528727a/">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg"
         alt="Linkedin"
         width="5%"
