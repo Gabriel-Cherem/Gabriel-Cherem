@@ -238,14 +238,9 @@ Me chamo **Gabriel Jeremias Cherem**, tenho 20 anos e sou natural de Florianópo
     width="100"
     alt="Cat Programming"
   />
-</p>
-
-</p>
-
 
 ---
 
-<br/>
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Gabriel-Cherem&color=blue" alt="Profile views">
