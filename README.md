@@ -1,7 +1,7 @@
 <img align="left"  >
   <source media="(prefers-color-scheme: dark)"
           srcset="https://avatars.githubusercontent.com/u/205702335?v=4&size=64">
-  <img align="left" width="75px" alt="Gabriel Cherem"
+  <img align="left" width="10%" alt="Gabriel Cherem"
        src="https://avatars.githubusercontent.com/u/205702335?v=4&size=64">
 </img>
 
@@ -22,10 +22,19 @@ Me chamo **Gabriel Jeremias Cherem**, tenho 20 anos e sou natural de Florianópo
 
 ## Statistics
 <div align="center">
-    no context
-
+   
 
 </div>
+
+![stats-theme](https://stats.pphat.top/stats?username=Gabriel-Cherem&theme=tokyonight&avatar_mode=radar)
+
+![languages-card](https://stats.pphat.top/languages?username=Gabriel-Cherem&type=card)
+
+
+
+
+
+
 
 
 
@@ -36,7 +45,7 @@ Me chamo **Gabriel Jeremias Cherem**, tenho 20 anos e sou natural de Florianópo
 - **Técnico em Telecomunicações** - IFSC (Concluído)
 
 
-## 💻 Sobre mim
+## 💻 About me
 
 - 🔭 Aspirante a Desenvolvedor Fullstack e Entusiasta do mundo tech!!
 - 🌱 Sempre aprendendo novas tecnologias
