@@ -17,7 +17,7 @@
 Desenvolvedor Aprendiz - Softplan
 </h2>
 
-Me chamo **Gabriel Jeremias Cherem**, tenho 20 anos e sou natural de Florianópolis/SC. Concluí o ensino médio no IFSC, com o curso técnico em Telecomunicações. Atualmente, estou cursando Ciência da Computação na Univali. Sou apaixonado por Desenvolvimento de Software e aqui é onde Compartilho meus projetos.
+Me chamo **Gabriel Jeremias Cherem**, tenho 21 anos e sou natural de Florianópolis/SC. Concluí o ensino médio no IFSC, com o curso técnico em Telecomunicações. Atualmente, estou cursando Ciência da Computação na Univali. Sou apaixonado por Desenvolvimento de Software e aqui é onde Compartilho meus projetos.
 
 
 ## Statistics
