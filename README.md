@@ -1,9 +1,9 @@
-<img align="left"  >
+<picture align="left"  >
   <source media="(prefers-color-scheme: dark)"
           srcset="https://avatars.githubusercontent.com/u/205702335?v=4&size=64">
   <img align="left" width="10%" alt="Gabriel Cherem"
        src="https://avatars.githubusercontent.com/u/205702335?v=4&size=64">
-</img>
+</picture>
 
 <br>
 </br>
@@ -29,10 +29,6 @@ Me chamo **Gabriel Jeremias Cherem**, tenho 20 anos e sou natural de Florianópo
 ![stats-theme](https://stats.pphat.top/stats?username=Gabriel-Cherem&theme=tokyonight&avatar_mode=radar)
 
 ![languages-card](https://stats.pphat.top/languages?username=Gabriel-Cherem&type=card)
-
-
-
-
 
 
 
@@ -223,13 +219,6 @@ Me chamo **Gabriel Jeremias Cherem**, tenho 20 anos e sou natural de Florianópo
     />
 </a>
 
-<a href="gabrieljeremiasc64@gmail.com">
-    <img
-      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSEEy1eDnhKAc0Bv5ITVMSFVybEQmanymmTYjSGwCpgg&s=10"
-      alt="Gmail"
-        width="5%"
-    />
-  </a>
 
 </div>
 
