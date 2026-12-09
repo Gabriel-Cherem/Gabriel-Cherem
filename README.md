@@ -1,15 +1,32 @@
+<img align="left"  >
+  <source media="(prefers-color-scheme: dark)"
+          srcset="https://avatars.githubusercontent.com/u/205702335?v=4&size=64">
+  <img align="left" width="75px" alt="Gabriel Cherem"
+       src="https://avatars.githubusercontent.com/u/205702335?v=4&size=64">
+</img>
 
+<br>
+</br>
 
-## Desenvolvedor Aprendiz
+<h1 align="center" border: 6px solid>
+    Bem vindo ao repositório do Gabriel
+    
+</h1>
+
+<h2>
+Desenvolvedor Aprendiz - Softplan
+</h2>
 
 Me chamo **Gabriel Jeremias Cherem**, tenho 20 anos e sou natural de Florianópolis/SC. Concluí o ensino médio no IFSC, com o curso técnico em Telecomunicações. Atualmente, estou cursando Ciência da Computação na Univali. Sou apaixonado por Desenvolvimento de Software e aqui é onde Compartilho meus projetos.
 
 
+## Statistics
+<div align="center">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Gabriel-Cherem&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br"/>
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriel-Cherem&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br"/>
+</div>
 
-### 🌐 Conecte-se comigo
 
-[![GitHub Followers](https://img.shields.io/badge/GitHub-Followers-blue?style=for-the-badge&logo=github)](https://github.com/Gabriel-Cherem?tab=followers)
-[![GitHub Following](https://img.shields.io/badge/GitHub-Following-green?style=for-the-badge&logo=github)](https://github.com/Gabriel-Cherem?tab=following)
 
 
 
@@ -178,3 +195,56 @@ Me chamo **Gabriel Jeremias Cherem**, tenho 20 anos e sou natural de Florianópo
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Gabriel-Cherem&color=blue" alt="Profile views">
 </div>
+
+
+
+
+## Conecte-se Comigo
+
+<div align="center">
+<a href="https://www.linkedin.com/in/gabriel-jeremias-cherem-66528727a/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg"
+        alt="Linkedin"
+        width="8%"
+    />
+</a>
+
+<a href="https://www.reddit.com/user/GabrielJeremas/">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpdypmCZ-Xd6M1xddmNzKHHxKn2n2Z5c8-V8_eGx5ldQ&s=10"
+        alt="Reddit"
+        width="8%"
+    />
+</a>
+
+<a href="gabrieljeremiasc64@gmail.com">
+    <img
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSEEy1eDnhKAc0Bv5ITVMSFVybEQmanymmTYjSGwCpgg&s=10"
+      alt="Gmail"
+        width="10%"
+    />
+  </a>
+
+</div>
+
+<br>
+</br>
+
+---
+
+<p align="center">
+    Fica ai com o gatinho correndo :)
+</p>
+
+<p align="center">
+    <img
+        src=""
+        width=""
+        alt="Softflow"
+    > 
+
+
+
+
+
+
+
