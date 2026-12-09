@@ -22,10 +22,10 @@ Me chamo **Gabriel Jeremias Cherem**, tenho 20 anos e sou natural de Florianópo
 
 ## Statistics
 <div align="center">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Gabriel-Cherem&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriel-Cherem&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br"/>
-</div>
+    no context
 
+
+</div>
 
 
 
@@ -192,9 +192,6 @@ Me chamo **Gabriel Jeremias Cherem**, tenho 20 anos e sou natural de Florianópo
 
 
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Gabriel-Cherem&color=blue" alt="Profile views">
-</div>
 
 
 
@@ -202,7 +199,8 @@ Me chamo **Gabriel Jeremias Cherem**, tenho 20 anos e sou natural de Florianópo
 ## Conecte-se Comigo
 
 <div align="center">
-<a href="https://www.linkedin.com/in/gabriel-jeremias-cherem-66528727a/">
+
+<a  href="https:wwwlinkedincomingabriel-jeremias-cherem-66528727a">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg"
         alt="Linkedin"
         width="8%"
@@ -232,19 +230,25 @@ Me chamo **Gabriel Jeremias Cherem**, tenho 20 anos e sou natural de Florianópo
 ---
 
 <p align="center">
-    Fica ai com o gatinho correndo :)
+    Por hoje é só pessoal
+
 </p>
 
 <p align="center">
-    <img
-        src=""
-        width=""
-        alt="Softflow"
-    > 
+  <img
+    src="https://i.giphy.com/P8ef3Dkynk0xLx1h1T.webp"
+    width="100"
+    alt="Cat Programming"
+  />
+</p>
+
+</p>
 
 
+---
 
+<br/>
 
-
-
-
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Gabriel-Cherem&color=blue" alt="Profile views">
+</div>
