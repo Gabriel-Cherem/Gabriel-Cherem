@@ -20,7 +20,7 @@ Desenvolvedor Aprendiz - Softplan
 Me chamo **Gabriel Jeremias Cherem**, tenho 21 anos e sou natural de Florianópolis/SC. Concluí o ensino médio no IFSC, com o curso técnico em Telecomunicações. Atualmente, estou cursando Ciência da Computação na Univali. Sou apaixonado por Desenvolvimento de Software e aqui é onde Compartilho meus projetos.
 
 
-## Statistics
+## Dev Status
 <div align="center">
    
 
@@ -34,7 +34,15 @@ Me chamo **Gabriel Jeremias Cherem**, tenho 21 anos e sou natural de Florianópo
   
 ![stats-theme](https://stats.pphat.top/stats?username=Gabriel-Cherem&theme=tokyonight&avatar_mode=radar)
 
+
+![badge-combined](https://stats.pphat.top/badges?username=Gabriel-Cherem&name=visitors,total-stars,repositories,total-issues,followers,total-pull-requests&column=3&theme=galaxy,aurora,ocean&effect=wave&size=large&p=15)
+
+
+
+
 </div>
+
+
 
 
 
