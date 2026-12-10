@@ -55,6 +55,14 @@ Me chamo **Gabriel Jeremias Cherem**, tenho 21 anos e sou natural de Florianópo
 - 🎓 21 anos
 
 
+---
+
+
+
+
+
+
+
 ## 🤖 Linguagens e Tecnologias
 
 **Linguagens:** 
@@ -201,8 +209,14 @@ Me chamo **Gabriel Jeremias Cherem**, tenho 21 anos e sou natural de Florianópo
 <br>
 <br/>
 
+---
 
+## Commits
+<div align="center">
+  
+  ![graph-wave](https://stats.pphat.top/graph?username=Gabriel-Cherem&animate=wave&theme=aurora) 
 
+</div>
 
 
 
@@ -249,5 +263,8 @@ Me chamo **Gabriel Jeremias Cherem**, tenho 21 anos e sou natural de Florianópo
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Gabriel-Cherem&color=blue" alt="Profile views">
 </div>
+
+
+
 
 
